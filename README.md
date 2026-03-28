@@ -1,4 +1,4 @@
-## Hi👋,I'm Chandan C Marambid
+## Hi👋,I'm Amruta C Marambid
 <!--
 **Amruta-232006/Amruta-232006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
